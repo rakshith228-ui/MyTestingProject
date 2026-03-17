@@ -1,1 +1,1 @@
-My 1st Project for Git - As a automation tester
+My 1st Project for Git - As a automation tester from tester branch
